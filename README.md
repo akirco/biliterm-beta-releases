@@ -8,7 +8,7 @@ private; this one only carries the built binaries.
 
 ```
 # https://github.com/marcosnils/bin
-bin install https://github.com/akirco/biliterm-beta-releases/releases/tag/v0.2.0-beta.1
+bin install https://github.com/akirco/biliterm-beta-releases/releases/tag/v0.2.0-beta.3
 ```
 ### or
 
